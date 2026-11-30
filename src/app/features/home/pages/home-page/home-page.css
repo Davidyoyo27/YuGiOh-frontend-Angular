@@ -21,6 +21,7 @@ main {
 
 .no-statistics {
     color: var(--color-type-red);
+    width: 70%;
 }
 
 .container-primary-stats-player {
