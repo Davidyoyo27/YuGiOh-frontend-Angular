@@ -22,6 +22,10 @@ h1 {
     margin-left: 2rem;
 }
 
+.cont-principal-text p {
+    width: 70%;
+}
+
 .pi-angle-right {
     order: 1;
 }
