@@ -32,7 +32,9 @@
           <button (click)="createDuelGame()" class="button-v2">Crear sala</button>
         </div>
       } @else {
-        <p class="error-no-profile">{{ validationNotProfilePlayer }}</p>
+        <div class="cont-no-profile">
+          <p class="error-no-profile">{{ validationNotProfilePlayer }}</p>
+        </div>
       }
     </div>
   </div>

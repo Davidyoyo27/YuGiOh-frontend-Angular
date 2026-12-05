@@ -58,3 +58,11 @@ button:hover {
 .button-option {
     color: #000000;
 }
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
+    .button-option {
+        color: #ffff;
+    }
+}

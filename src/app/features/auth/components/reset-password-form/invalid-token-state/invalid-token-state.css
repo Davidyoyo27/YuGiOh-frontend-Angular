@@ -15,7 +15,7 @@ main {
     margin-bottom: 1rem;
 }
 
-.content-logo h1{
+.content-logo h1 {
     color: var(--color-title-first);
     margin: .5rem 0rem .5rem 0rem;
 }
@@ -70,11 +70,11 @@ img {
     align-items: center;
 }
 
-.content-box p{
+.content-box p {
     text-align: center;
 }
 
-.content-box h1{
+.content-box h1 {
     margin: 2rem 0rem 2rem 0rem;
 }
 
@@ -116,21 +116,19 @@ img {
     font-weight: bold;
 }
 
-.divider{
+.divider {
     position: relative;
     width: 300px;
     height: 1px;
     margin: 30px auto;
-    background: linear-gradient(
-        to right,
-        transparent,
-        rgba(212,177,90,.3),
-        rgba(212,177,90,.3),
-        transparent
-    );
+    background: linear-gradient(to right,
+            transparent,
+            rgba(212, 177, 90, .3),
+            rgba(212, 177, 90, .3),
+            transparent);
 }
 
-.diamond{
+.diamond {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -138,5 +136,14 @@ img {
     height: 6px;
     background: #d4b15a;
     transform: translate(-50%, -50%) rotate(45deg);
-    box-shadow: 0 0 4px rgba(212,177,90,.4);
+    box-shadow: 0 0 4px rgba(212, 177, 90, .4);
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
+
+    .content {
+        width: 100%;
+    }
 }

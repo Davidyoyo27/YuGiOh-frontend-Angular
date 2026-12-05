@@ -163,8 +163,9 @@ button:hover {
     color: #d4b15a;
 }
 
+/* RESPONSIVE MOBILE */
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
     .table-header {
         flex-direction: column;
         align-items: stretch;
@@ -174,5 +175,9 @@ button:hover {
     .table-header p-select {
         max-width: none;
         width: 100%;
+    }
+
+    .button-option {
+        color: #ffff;
     }
 }

@@ -5,8 +5,8 @@ p {
 
 h2 {
     color: var(--color-title-first);
-    margin: 0 0 7px;
-    font-size: clamp(20px, 2vw, 26px);
+    margin-bottom: 1rem;
+    font-size: clamp(2rem, 2vw, 26px);
     font-weight: 600;
 }
 
@@ -30,13 +30,15 @@ h2 {
     justify-content: space-between;
     align-items: center;
     gap: 20px;
-    margin-bottom: 26px;
+    margin-bottom: 2rem;
+    margin-left: 1rem;
 }
 
 .page-title p {
     margin: 0;
     color: var(--color-text-second);
     text-align: left;
+    width: 80%;
 }
 
 .duels-grid {
@@ -51,7 +53,7 @@ h2 {
     flex-direction: column;
     min-width: 0;
     height: 100%;
-    padding: 17px;
+    padding: 1rem;
     border: 1px solid rgba(220, 169, 45, 0.4);
     border-radius: 10px;
     background: linear-gradient(145deg, #071018, #050a10);

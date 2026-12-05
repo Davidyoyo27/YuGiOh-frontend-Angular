@@ -24,10 +24,11 @@ p {
 
 .cont-text p {
     color: var(--color-text-second);
+    width: 80%;
 }
 
 .container {
-    margin: 2rem 4rem 0rem 4rem;
+    margin: 2rem 2rem 0rem 2rem;
 }
 
 .select-box {
