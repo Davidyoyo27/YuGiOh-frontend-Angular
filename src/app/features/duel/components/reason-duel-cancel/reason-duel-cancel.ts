@@ -8,6 +8,7 @@ import { MessageModule } from 'primeng/message';
 import { ToastModule } from 'primeng/toast';
 import { RippleModule } from 'primeng/ripple';
 import { MessageService } from 'primeng/api';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-reason-duel-cancel',
@@ -20,9 +21,11 @@ export class ReasonDuelCancel {
   // injects
   duelGameService = inject(DuelGameService);
   messageService = inject(MessageService);
+  router = inject(Router);
 
   visible = model(false);
   cancelReason: string = '';
+  timeMessageExpiration = 5000;
 
   // inputs
   duelId = input<number>(0);
@@ -34,7 +37,11 @@ export class ReasonDuelCancel {
           severity: 'success',
           summary: 'Éxito',
           detail: resp.message,
+          life: this.timeMessageExpiration,
         });
+        setTimeout(() => {
+          this.router.navigate(['/home']);
+        }, this.timeMessageExpiration + 1000);
       },
       error: (err) => {
         this.messageService.add({

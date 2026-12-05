@@ -55,6 +55,7 @@ button:hover {
 .error-no-profile{
     color: var(--color-type-red);
     text-align: center;
+    width: 95%;
 }
 
 @keyframes waitingBlink {

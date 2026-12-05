@@ -9,10 +9,9 @@
       <h2>Activa tu cuenta</h2>
       <p class="sended-email-text">Hemos enviado un codigo de activación a tu correo.</p>
       <input type="email" placeholder="Correo" [(ngModel)]="email" name="email" />
-      <label class="insert-code-text" for="">Ingresa el código de 6 digitos</label>
+      <label class="insert-code-text" for="">Ingresa el código de 8 caracteres</label>
       <p-inputotp
         #otpModel="ngModel"
-        size="large"
         [(ngModel)]="codeActivation"
         name="codeActivation"
         [length]="8"

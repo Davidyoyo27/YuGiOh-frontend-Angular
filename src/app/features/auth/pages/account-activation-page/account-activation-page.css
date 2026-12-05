@@ -60,7 +60,6 @@ img {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    width: 30rem;
     min-height: 38rem;
     border-radius: 1rem;
     border: 2px #2f2f2f solid;
@@ -76,7 +75,7 @@ img {
 
 /* INPUTS */
 input {
-    width: 100%;
+    width: 80%;
     background: rgba(5, 10, 20, .9);
     border: 1px solid rgba(212, 177, 90, .5);
     border-radius: .3rem;
@@ -97,12 +96,13 @@ input:focus {
 }
 
 .error-box,
-.error-box li, .alert-box li {
+.error-box li,
+.alert-box li {
     color: #cd2020;
 }
 
 button {
-    width: 100%;
+    width: 70%;
     height: 60px;
     border: none;
     font-size: 18px;
@@ -143,4 +143,12 @@ button:hover {
 
 .validations-box {
     margin: 2rem 0rem 2rem 0rem;
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
+    .content-box {
+        margin: 0rem 0rem 0rem 0rem;
+    }
 }

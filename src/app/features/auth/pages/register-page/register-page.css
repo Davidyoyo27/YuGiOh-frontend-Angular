@@ -140,3 +140,11 @@ input:focus {
 .error-box li {
     color: #cd2020;
 }
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
+    .content {
+        width: 100%;
+    }
+}

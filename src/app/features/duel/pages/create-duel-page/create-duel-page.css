@@ -1,5 +1,5 @@
 p {
-    color: var(--color-text-third);
+    color: var(--color-text-second);
     margin-top: 1rem;
 }
 
@@ -85,8 +85,15 @@ button {
     box-shadow: 0 0 20px rgba(255, 215, 0, .35);
 }
 
-.error-no-profile{
+.cont-no-profile {
+    display: flex;
+    justify-content: center;
+}
+
+.error-no-profile {
     color: var(--color-type-red);
+    width: 70%;
+    text-align: center;
 }
 
 .dark-select {

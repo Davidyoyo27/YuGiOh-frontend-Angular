@@ -1,5 +1,6 @@
 h3 {
     color: #ffff;
+    text-align: center;
 }
 
 .container {
@@ -132,21 +133,57 @@ h3 {
     transform: translateY(2px);
 }
 
-@media (max-width: 500px) {
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
     .box {
-        padding: 20px;
+        width: min(100%, 18rem);
+        padding: 1rem;
+    }
+
+    .box h3 {
+        font-size: 1rem;
+        margin-top: 0;
     }
 
     .first-section {
-        gap: 12px;
+        gap: 10px;
     }
 
     .life-points {
-        min-height: 85px;
+        min-height: 65px;
+        border-radius: 9px;
+    }
+
+    .life-points p {
+        font-size: clamp(28px, 7vw, 40px);
+    }
+
+    .add-points {
+        gap: 7px;
     }
 
     .add-points button {
-        width: 48px;
-        height: 40px;
+        width: 40px;
+        height: 34px;
+        font-size: 20px;
+    }
+
+    .box > p {
+        margin: 14px 0;
+        font-size: 14px;
+    }
+
+    .space {
+        margin-top: 2.8rem;
+    }
+
+    .points {
+        gap: 7px;
+    }
+
+    .points button {
+        padding: .7rem .5rem;
+        font-size: 14px;
     }
 }
